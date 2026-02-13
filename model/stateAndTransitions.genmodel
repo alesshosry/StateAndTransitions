@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/StateAndTransitions/src-gen" creationIcons="false"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel"
+    modelDirectory="/StateAndTransitions/src-gen" creationIcons="false"
     editDirectory="/StateAndTransitions.edit/src-gen" editorDirectory="/StateAndTransitions.editor/src-gen"
     modelPluginID="StateAndTransitions" modelName="StateAndTransitions" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
     codeFormatting="true" importerID="org.eclipse.emf.importer.ecore" complianceLevel="21.0"
@@ -8,7 +9,20 @@
   <foreignModel>stateAndTransitions.ecore</foreignModel>
   <testsDirectory xsi:nil="true"/>
   <genPackages prefix="StateAndTransitions" disposableProviderFactory="true" ecorePackage="stateAndTransitions.ecore#/">
-    <genClasses ecoreClass="stateAndTransitions.ecore#//State"/>
-    <genClasses ecoreClass="stateAndTransitions.ecore#//Transition"/>
+    <genClasses ecoreClass="stateAndTransitions.ecore#//State">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute stateAndTransitions.ecore#//State/name"/>
+    </genClasses>
+    <genClasses ecoreClass="stateAndTransitions.ecore#//Transition">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute stateAndTransitions.ecore#//Transition/name"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute stateAndTransitions.ecore#//Transition/weight"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference stateAndTransitions.ecore#//Transition/source"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference stateAndTransitions.ecore#//Transition/target"/>
+    </genClasses>
+    <genClasses ecoreClass="stateAndTransitions.ecore#//StateMachine">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute stateAndTransitions.ecore#//StateMachine/name"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute stateAndTransitions.ecore#//StateMachine/description"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference stateAndTransitions.ecore#//StateMachine/transition"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference stateAndTransitions.ecore#//StateMachine/state"/>
+    </genClasses>
   </genPackages>
 </genmodel:GenModel>

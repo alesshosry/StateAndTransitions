@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<stateAndTransitions:State
-    xmi:version="2.0"
-    xmlns:xmi="http://www.omg.org/XMI"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xmlns:stateAndTransitions="http://www.example.org/stateAndTransitions"
-    xsi:schemaLocation="http://www.example.org/stateAndTransitions stateAndTransitions.ecore"
-    name="Red"/>
