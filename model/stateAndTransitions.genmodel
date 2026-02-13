@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/StateAndTransitions/src-gen" creationIcons="false"
+    editDirectory="/StateAndTransitions.edit/src-gen" editorDirectory="/StateAndTransitions.editor/src-gen"
+    modelPluginID="StateAndTransitions" modelName="StateAndTransitions" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
+    codeFormatting="true" importerID="org.eclipse.emf.importer.ecore" complianceLevel="21.0"
+    copyrightFields="false" operationReflection="true" importOrganizing="true">
+  <foreignModel>stateAndTransitions.ecore</foreignModel>
+  <testsDirectory xsi:nil="true"/>
+  <genPackages prefix="StateAndTransitions" disposableProviderFactory="true" ecorePackage="stateAndTransitions.ecore#/">
+    <genClasses ecoreClass="stateAndTransitions.ecore#//State"/>
+    <genClasses ecoreClass="stateAndTransitions.ecore#//Transition"/>
+  </genPackages>
+</genmodel:GenModel>
